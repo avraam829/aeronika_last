@@ -1,0 +1,28 @@
+# зависимости
+/node_modules
+
+# сборка (может быть /public/build или /dist)
+build
+dist
+.svelte-kit
+
+# временные файлы IDE
+.vscode/
+.idea/
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# env-файлы с секретами
+.env
+.env.*
+
+# npm/yarn/pnpm логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# lock-файлы (только если их не коммитите)
+# *.lock
